@@ -1,0 +1,8 @@
+{
+  "name": "dona-sobrancelha",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/preview.mjs",
+    "check": "node --check public/site.js && node --check scripts/preview.mjs"
+  }
+}
